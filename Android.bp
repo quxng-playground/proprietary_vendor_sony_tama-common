@@ -4,6 +4,7 @@
 
 soong_namespace {
     imports: [
+        "vendor/sony/apollo",
         "device/sony/tama-common",
         "hardware/qcom-caf/sdm845",
         "hardware/qcom-caf/wlan",
@@ -21019,7 +21020,6 @@ cc_prebuilt_library_shared {
                 "libjpeg",
                 "libpiex",
                 "libpng",
-                "libheif",
                 "libnativewindow",
                 "libEGL",
                 "libGLESv2",
@@ -21051,7 +21051,6 @@ cc_prebuilt_library_shared {
                 "libjpeg",
                 "libpiex",
                 "libpng",
-                "libheif",
                 "libnativewindow",
                 "libEGL",
                 "libGLESv2",
@@ -22167,6 +22166,7 @@ cc_prebuilt_library_shared {
                 "libwfdmminterface",
                 "libwfddisplayconfig",
                 "libmedia_helper",
+                "libaudiobase",
                 "libaudioclient",
                 "libwfdavenhancements",
                 "libhidlbase",
@@ -22208,10 +22208,11 @@ cc_prebuilt_library_shared {
                 "libinput",
                 "libwfdmminterface",
                 "libmedia_helper",
+                "libwfdservice_shim",
                 "libaudioclient",
-                "libaudiofoundation",
+                "libaudiofoundation_system",
                 "audioclient-types-aidl-cpp",
-                "android.media.audio.common.types-V4-cpp",
+                "android.media.audio.common.types-V6-cpp",
                 "libwfdmmsrc_system",
                 "libwfdavenhancements",
                 "libhidlbase",
@@ -25227,64 +25228,4 @@ install_symlink {
     system_ext_specific: true,
     installed_location: "priv-app/WfdService/lib/arm64/libwfdnative.so",
     symlink_target: "/system_ext/lib64/libwfdnative.so",
-}
-
-cc_library_shared {
-    name: "android.hardware.bluetooth@1.0-impl-qti",
-    compile_multilib: "both",
-    soc_specific: true,
-}
-
-cc_library_shared {
-    name: "libacdbloader",
-    compile_multilib: "both",
-    soc_specific: true,
-}
-
-cc_library_shared {
-    name: "libexcal_core",
-    compile_multilib: "both",
-    soc_specific: true,
-}
-
-cc_library_shared {
-    name: "liblbs_core",
-    compile_multilib: "both",
-    soc_specific: true,
-}
-
-cc_library_shared {
-    name: "libloc_api_v02",
-    compile_multilib: "both",
-    soc_specific: true,
-}
-
-cc_library_shared {
-    name: "libsomc_camerapal",
-    compile_multilib: "both",
-    soc_specific: true,
-}
-
-cc_library_shared {
-    name: "sensors.ssc",
-    compile_multilib: "both",
-    soc_specific: true,
-}
-
-cc_library_shared {
-    name: "libcacao_process_ctrl",
-    compile_multilib: "32",
-    soc_specific: true,
-}
-
-cc_library_shared {
-    name: "libexcal_system",
-    compile_multilib: "32",
-    soc_specific: true,
-}
-
-cc_library_shared {
-    name: "libsomc_chokoballpal",
-    compile_multilib: "32",
-    soc_specific: true,
 }
